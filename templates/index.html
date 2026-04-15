@@ -55,9 +55,11 @@ body {
   <div class="leftcolumn">
      {% for post in posts reversed %}  <!-- reversed makes the latest post come to the top -->
     <div class="card">
-       <h2>{{post.title}}</h2>
-       <h2>{{post.created_at}}</h2>
-       <h2>{{post.body | truncatewords:20}}</h2>
+       <a style="text-decoration: none; color: black;" href="/post/{{post.id}}">
+        <h2>{{post.title}}</h2>
+        <h2>{{post.created_at}}</h2>
+        <h2>{{post.body | truncatewords:20}}</h2>
+       </a>
     </div>
     {% endfor %}
   </div>
