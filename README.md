@@ -17,7 +17,7 @@ A minimalist blog application built with Django that allows admin users to perfo
 |-------------|----------------|
 | ![Create](./screenshots/postpageSetup.png) | ![List](./screenshots/template.png) |
 
-*Place your screenshots in the `/screenshots` folder*
+*To see other screenshots, visite the `/screenshots` folder*
 
 ## Project Overview
 
